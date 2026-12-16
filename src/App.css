@@ -1,0 +1,32 @@
+
+.basic-form {
+  width: 350px;
+  margin: 20px auto;
+}
+
+.basic-form label {
+  display: block;
+  margin-bottom: 5px;
+  margin-top: 15px;
+  text-align: left;
+}
+
+.basic-form input,
+.basic-form textarea,
+.basic-form select {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+.basic-form textarea {
+  height: 80px;
+}
+
+.basic-form button {
+  margin-top: 10px;
+  padding: 8px 20px;
+  cursor: pointer;
+}
