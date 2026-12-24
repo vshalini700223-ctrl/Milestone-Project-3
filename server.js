@@ -19,7 +19,7 @@ const corsOption = {
 app.use(cors(corsOption));
 
 // 3. Connect MongoDB
-mongoose.connect("mongodb+srv://vshalini700223_db_user:duSuOcHCVhaq3NPW@cluster0.boki835.mongodb.net/taskmanager")
+mongoose.connect("mongodb+srv://vshalini700223_db_user:Kqg495C4Uk1S1dlq@cluster0.boki835.mongodb.net/taskmanager")
 .then(() => {
     console.log("MongoDB connected successfully!");
 
